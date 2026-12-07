@@ -220,8 +220,10 @@ content:
   subfolders: false
   view:
     primary: title
-    sort: order
-    order: asc
+    sort: [order, title]
+    default:
+      sort: order
+      order: asc
   fields:
   - name: order
     label: Display order
