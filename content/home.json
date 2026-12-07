@@ -1,0 +1,26 @@
+{
+  "eyebrow": "Business strategy × Data science × AI",
+  "headline_first": "Intelligence.",
+  "headline_second": "With",
+  "headline_accent": "purpose.",
+  "intro": "I bridge the gap between business strategy and data science, building intelligent solutions that help organisations make better decisions and create meaningful impact.",
+  "primary_label": "Explore my work →",
+  "secondary_label": "More about me",
+  "stats": [
+    {
+      "value": "10+ years",
+      "label": "Professional experience"
+    },
+    {
+      "value": "Business-first",
+      "label": "Analytical thinking"
+    },
+    {
+      "value": "End-to-end",
+      "label": "Data & AI solutions"
+    }
+  ],
+  "work_title": "Selected work",
+  "work_intro": "Five connected initiatives from my work with Virgin Voyages — from building a trusted customer foundation to putting intelligence into action.",
+  "work_note": "Case studies describe my contributions, analytical thinking and business outcomes at a shareable level. Internal implementation and confidential metrics are excluded."
+}

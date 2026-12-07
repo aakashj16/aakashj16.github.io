@@ -1,0 +1,44 @@
+{
+  "order": 3,
+  "organisation": "Virgin Voyages",
+  "title": "Predictive Customer Lifetime Value",
+  "category": "Predictive modelling",
+  "intro": "Estimating future customer value by combining rebooking likelihood with expected future spend.",
+  "tags": [
+    "Python",
+    "Machine learning",
+    "Calibration"
+  ],
+  "area": "Predictive analytics & commercial strategy",
+  "impact": "Improved probability and spend calibration against an internal baseline in historical holdout evaluation.",
+  "status": "Validated model benchmark",
+  "problem": "Past revenue is not the same as future potential. A customer who spent heavily before may not return, while a newer customer may be more likely to book again. Marketing needs a forward-looking estimate that is useful both for ranking customers and planning spend.",
+  "role": "I developed and benchmarked predictive modelling approaches, aligned the target definitions with commercial requirements, investigated calibration and assessed the usefulness of customer rankings.",
+  "approach": [
+    "Define future value using a fixed prediction horizon and information available at the scoring date.",
+    "Estimate rebooking likelihood and conditional future spend as separate modelling problems.",
+    "Combine both estimates into expected future value.",
+    "Evaluate out-of-time predictions for ranking quality, probability calibration, monetary bias and revenue concentration."
+  ],
+  "example": "A fictional customer has a 30% probability of booking again and an expected spend of $2,000 if they do. Their illustrative expected value is 0.30 × $2,000 = $600. A second customer with a 60% likelihood and $900 conditional spend has an expected value of $540. The numbers are synthetic.",
+  "deep": [
+    {
+      "title": "Why two stages?",
+      "description": "Future spend is often zero for customers who do not return. Separating likelihood from conditional spend makes the two sources of uncertainty easier to evaluate and interpret."
+    },
+    {
+      "title": "Time-aware evaluation",
+      "description": "A historical cutoff separates information available at prediction time from future outcomes. Later holdouts help assess whether the model generalises without leaking future information."
+    },
+    {
+      "title": "Calibration and ranking",
+      "description": "Calibration asks whether predicted probabilities and monetary amounts are credible on average. Ranking asks whether the highest-scored customers capture a meaningful share of future value. Both matter for different decisions."
+    },
+    {
+      "title": "Commercial use",
+      "description": "Value estimates can inform prioritisation, retention and budget allocation, but should not be interpreted as the incremental effect of a marketing treatment."
+    }
+  ],
+  "value": "Historical benchmark evaluation showed reduced probability and spend bias versus an internal baseline. The model provides a basis for customer prioritisation and resource planning; realised revenue impact requires separate controlled measurement.",
+  "learning": "Predictive performance must be judged against the intended business decision, not just a single accuracy metric."
+}

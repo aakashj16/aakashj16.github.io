@@ -1,0 +1,45 @@
+{
+  "order": 5,
+  "organisation": "Virgin Voyages",
+  "title": "Customer Segmentation & Marketing Activation",
+  "category": "Marketing activation",
+  "intro": "Building customer audiences that translate customer intelligence into targeted marketing across digital and direct-mail channels.",
+  "tags": [
+    "Amperity",
+    "SQL",
+    "Audience strategy",
+    "Marketing activation"
+  ],
+  "area": "Customer analytics & cross-channel marketing",
+  "impact": "Built customer segments used across five marketing platforms: Google Ads, Meta, TikTok, Pinterest and PebblePost.",
+  "status": "Operational marketing activation",
+  "problem": "Marketing teams need to reach appropriate customers across multiple channels without treating every customer identically. Consistent audience definitions are essential to align acquisition, retention, re-engagement and customer communications.",
+  "role": "I build and maintain customer segments that translate marketing requirements into reusable audience definitions. My work connects the customer data foundation with marketing activation across Google Ads, Meta, TikTok, Pinterest and PebblePost.",
+  "approach": [
+    "Translate commercial and marketing objectives into clear audience requirements.",
+    "Use relevant customer history, lifecycle, engagement and value signals to define reusable groups.",
+    "Validate audience membership, population consistency and relevant channel eligibility before activation.",
+    "Maintain definitions as business needs evolve and support audience-level monitoring."
+  ],
+  "example": "For a fictional travel brand, a campaign could distinguish returning customers who may be interested in another trip from prospects who have never booked. The marketing teams can use appropriate audiences across advertising and direct mail rather than distributing the same message to everyone.",
+  "deep": [
+    {
+      "title": "From strategy to audiences",
+      "description": "Start with the marketing objective, translate it into measurable customer attributes, and define the population and exclusions. The intent is more important than the number of segments."
+    },
+    {
+      "title": "Cross-channel consistency",
+      "description": "A shared audience definition helps keep targeting intent consistent as campaigns move between Google Ads, Meta, TikTok, Pinterest and PebblePost. Each channel has its own matching and delivery constraints."
+    },
+    {
+      "title": "Audience quality",
+      "description": "Check population size, unexpected changes, overlap where relevant, and applicable eligibility and permission requirements. Avoid assuming that an exported audience equals the number of people reached."
+    },
+    {
+      "title": "Measurement",
+      "description": "Monitor audience delivery and outcomes. Controlled holdouts, where appropriate, help separate genuine incremental impact from bookings that would have happened without the campaign."
+    }
+  ],
+  "value": "The segments are used across five marketing platforms, connecting customer intelligence to practical marketing activation. This supports consistent targeting and differentiated messaging. Channel-specific return on investment and incremental revenue are not attributed to segmentation without approved evidence.",
+  "learning": "A segment creates value when it can be reliably activated and measured, not merely when it can be defined in SQL."
+}

@@ -1,0 +1,44 @@
+{
+  "order": 2,
+  "organisation": "Virgin Voyages",
+  "title": "Sailor Vibes",
+  "category": "Behavioural analytics",
+  "intro": "Turning observed onboard spending into interpretable behavioural profiles and practical personalisation signals.",
+  "tags": [
+    "BigQuery",
+    "Behavioural analytics",
+    "Segmentation"
+  ],
+  "area": "Customer segmentation & behavioural intelligence",
+  "impact": "Created a reusable behavioural segmentation framework that simplifies audience planning while retaining customer preference signals.",
+  "status": "Implemented analytical framework",
+  "problem": "Two customers with comparable total spend may value very different experiences. Booking history and aggregate revenue alone cannot explain what a customer chooses to spend on, how concentrated their interests are, or whether those interests are changing.",
+  "role": "I developed a rules-based behavioural framework using customer spending patterns, with an emphasis on interpretability, meaningful customer categories, and a manageable commercial audience structure.",
+  "approach": [
+    "Use observed spending as a behavioural proxy, distinguishing it from financial value.",
+    "Compare long-term and recent spending patterns to understand affinity and change.",
+    "Translate detailed behaviour into interpretable audience groupings while retaining useful preference signals.",
+    "Validate consistency and review the stability and usability of the audience framework."
+  ],
+  "example": "Two fictional guests spend similar amounts. One focuses on wellness and the other on destination experiences. They may benefit from different messages even though their historical monetary value looks similar.",
+  "deep": [
+    {
+      "title": "Behaviour versus value",
+      "description": "Financial totals and observed behavioural signals serve different purposes. Refunds, credits and included experiences can complicate the interpretation of spend, so a behavioural label must not be treated as proof of preference."
+    },
+    {
+      "title": "Time context",
+      "description": "Comparing longer-term patterns with a recent experience helps distinguish established interests from possible changes in behaviour."
+    },
+    {
+      "title": "Interpretable segmentation",
+      "description": "A rules-based approach offers transparency to marketing teams. A manageable audience taxonomy can coexist with richer descriptive signals for personalised treatments."
+    },
+    {
+      "title": "Evaluation",
+      "description": "Review audience consistency, stability and practical usefulness; campaign experiments are needed to measure incremental response."
+    }
+  ],
+  "value": "The framework translates granular behaviour into a smaller, interpretable set of audiences for planning and personalisation. It gives marketing teams more meaningful context than total spend alone. Live campaign or revenue uplift is not established here.",
+  "learning": "A model does not have to use machine learning to be useful. The right level of interpretability can be more valuable than unnecessary complexity."
+}

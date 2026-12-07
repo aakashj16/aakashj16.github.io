@@ -1,0 +1,301 @@
+media:
+  input: documents
+  output: /documents
+  extensions:
+  - pdf
+  rename: safe
+content:
+- name: site
+  label: Site settings
+  type: file
+  path: content/site.json
+  format: json
+  fields:
+  - name: name
+    label: Name
+    type: string
+    required: true
+  - name: wordmark
+    label: Wordmark
+    type: string
+    required: true
+  - name: site_url
+    label: Site url
+    type: string
+    required: true
+  - name: seo_title
+    label: Seo title
+    type: string
+    required: true
+  - name: seo_description
+    label: Seo description
+    type: text
+    required: true
+  - name: footer_note
+    label: Footer note
+    type: string
+    required: true
+  - name: copyright_year
+    label: Copyright year
+    type: string
+    required: true
+- name: home
+  label: Home & selected work
+  type: file
+  path: content/home.json
+  format: json
+  fields:
+  - name: eyebrow
+    label: Eyebrow
+    type: string
+    required: true
+  - name: headline_first
+    label: Headline first
+    type: string
+    required: true
+  - name: headline_second
+    label: Headline second
+    type: string
+    required: true
+  - name: headline_accent
+    label: Headline accent
+    type: string
+    required: true
+  - name: intro
+    label: Intro
+    type: text
+    required: true
+  - name: primary_label
+    label: Primary label
+    type: string
+    required: true
+  - name: secondary_label
+    label: Secondary label
+    type: string
+    required: true
+  - name: work_title
+    label: Work title
+    type: string
+    required: true
+  - name: work_intro
+    label: Work intro
+    type: text
+    required: true
+  - name: work_note
+    label: Work note
+    type: text
+    required: true
+  - name: stats
+    label: Stats
+    type: object
+    required: true
+    list: true
+    fields:
+    - name: value
+      label: Value
+      type: string
+      required: true
+    - name: label
+      label: Label
+      type: string
+      required: true
+- name: about
+  label: About me
+  type: file
+  path: content/about.json
+  format: json
+  fields:
+  - name: title_first
+    label: Title first
+    type: string
+    required: true
+  - name: title_second
+    label: Title second
+    type: string
+    required: true
+  - name: education
+    label: Education
+    type: string
+    required: true
+  - name: paragraphs
+    label: Paragraphs
+    type: text
+    required: true
+    list: true
+- name: expertise
+  label: Expertise
+  type: file
+  path: content/expertise.json
+  format: json
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: items
+    label: Items
+    type: object
+    required: true
+    list: true
+    fields:
+    - name: title
+      label: Title
+      type: string
+      required: true
+    - name: description
+      label: Description
+      type: text
+      required: true
+- name: contact
+  label: Contact & CV
+  type: file
+  path: content/contact.json
+  format: json
+  fields:
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: description
+    label: Description
+    type: text
+    required: true
+  - name: email
+    label: Email
+    type: string
+    required: true
+  - name: linkedin
+    label: Linkedin
+    type: string
+    required: true
+  - name: github
+    label: Github
+    type: string
+    required: true
+  - name: email_label
+    label: Email label
+    type: string
+    required: true
+  - name: email_description
+    label: Email description
+    type: string
+    required: true
+  - name: cv_label
+    label: Cv label
+    type: string
+    required: true
+  - name: cv_description
+    label: Cv description
+    type: string
+    required: true
+  - name: linkedin_label
+    label: Linkedin label
+    type: string
+    required: true
+  - name: linkedin_description
+    label: Linkedin description
+    type: string
+    required: true
+  - name: github_label
+    label: Github label
+    type: string
+    required: true
+  - name: github_description
+    label: Github description
+    type: string
+    required: true
+  - name: cv
+    label: CV PDF
+    type: file
+    required: true
+    options:
+      extensions:
+      - pdf
+- name: projects
+  label: Case studies
+  type: collection
+  path: content/projects
+  format: json
+  filename: '{primary}.json'
+  subfolders: false
+  view:
+    primary: title
+    sort: order
+    order: asc
+  fields:
+  - name: order
+    label: Display order
+    type: number
+    required: true
+  - name: organisation
+    label: Organisation
+    type: string
+    required: true
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: category
+    label: Category
+    type: string
+    required: true
+  - name: intro
+    label: Intro
+    type: text
+    required: true
+  - name: tags
+    label: Tags
+    type: string
+    required: true
+    list: true
+  - name: area
+    label: Area
+    type: string
+    required: true
+  - name: impact
+    label: Impact summary
+    type: text
+    required: true
+  - name: status
+    label: Evidence status
+    type: string
+    required: true
+  - name: problem
+    label: Business challenge
+    type: text
+    required: true
+  - name: role
+    label: My role
+    type: text
+    required: true
+  - name: approach
+    label: Analytical approach
+    type: text
+    required: true
+    list: true
+  - name: example
+    label: Fictional example
+    type: text
+    required: true
+  - name: deep
+    label: Deep
+    type: object
+    required: true
+    list: true
+    fields:
+    - name: title
+      label: Title
+      type: string
+      required: true
+    - name: description
+      label: Description
+      type: text
+      required: true
+  - name: value
+    label: Business impact & evidence
+    type: text
+    required: true
+  - name: learning
+    label: Key learning
+    type: text
+    required: true

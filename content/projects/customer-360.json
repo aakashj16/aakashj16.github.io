@@ -1,0 +1,45 @@
+{
+  "order": 1,
+  "organisation": "Virgin Voyages",
+  "title": "Customer 360",
+  "category": "Customer intelligence",
+  "intro": "Building a trusted customer foundation — from identity resolution to unified profiles and continuously evolving customer intelligence.",
+  "tags": [
+    "Amperity",
+    "Spark SQL",
+    "Identity resolution",
+    "CDP"
+  ],
+  "area": "Customer data platforms & data engineering",
+  "impact": "Established a shared customer foundation for audience activation, behavioural analytics and predictive modelling.",
+  "status": "Operational foundation",
+  "problem": "Customer information is often fragmented across reservations, profiles and engagement systems. Duplicate or incorrectly merged identities can distort customer history, segmentation and campaign eligibility. A reliable customer view must start with identifying the person correctly, not simply joining more tables.",
+  "role": "I worked across the customer data lifecycle: identity resolution, building the Customer 360 view, maintaining it, refining stitch rules, and evolving the profile with new customer markers that reflect changing business requirements. My contribution includes translating commercial needs into customer-level data definitions and validating changes for downstream consumers.",
+  "approach": [
+    "Resolve identities across relevant sources and refine stitching to reduce inappropriate matches.",
+    "Build a unified customer-level view combining profile, booking and engagement information.",
+    "Introduce and maintain meaningful lifecycle, behaviour and value markers aligned to business definitions.",
+    "Review data quality, uniqueness, coverage, consistency and downstream dependencies as definitions change."
+  ],
+  "example": "A fictional traveller uses different contact details when booking and interacting with marketing. Identity resolution brings appropriate records together, while the unified profile adds their booking history and engagement context. Teams can then distinguish a returning guest from a new prospect without relying on disconnected records.",
+  "deep": [
+    {
+      "title": "Identity first",
+      "description": "A customer key is only useful if it represents the right person. Stitch refinement balances false merges against missed matches; evaluating both is essential before altering a shared identity foundation."
+    },
+    {
+      "title": "Profile design",
+      "description": "Think of the customer view as a reusable data product. It brings together customer characteristics and historical activity at a consistent person-level grain, while keeping the meaning of each marker explicit."
+    },
+    {
+      "title": "Governance and evolution",
+      "description": "New business needs require new customer markers. Each change should be assessed for compatibility, missing values, uniqueness and the effect on audiences and models."
+    },
+    {
+      "title": "Validation",
+      "description": "Compare relevant population counts and marker coverage before and after changes, investigate unexpected discrepancies, and verify downstream definitions remain coherent."
+    }
+  ],
+  "value": "The shared customer view supports consistent audience definitions and makes the same foundation available for customer analytics, segmentation and personalisation. Refining identity and marker quality reduces the risk of contradictory customer classifications. No standalone revenue effect is asserted.",
+  "learning": "Customer intelligence starts with trusted identity and shared business definitions. A profile is a living data product, not a one-off deliverable."
+}

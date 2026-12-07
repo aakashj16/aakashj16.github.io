@@ -1,0 +1,44 @@
+{
+  "order": 4,
+  "organisation": "Virgin Voyages",
+  "title": "Sailor Recommendation Engine",
+  "category": "Personalisation",
+  "intro": "Personalising future voyage discovery and shore experiences across different stages of the customer journey.",
+  "tags": [
+    "Python",
+    "Ranking",
+    "Recommender systems"
+  ],
+  "area": "Recommendation systems & machine learning",
+  "impact": "Improved shore-experience recommendation relevance against baseline methods in historical evaluation.",
+  "status": "Validated recommendation benchmark",
+  "problem": "A travel catalogue offers many choices, yet what is popular overall may not be right for a particular guest. Future voyage discovery and experiences for a booked voyage also involve different decisions, constraints and timing.",
+  "role": "I developed recommendation workflows across future voyages and shore excursions, evaluated ranking approaches, and considered how to deliver relevant recommendations within the customer journey.",
+  "approach": [
+    "Separate future voyage recommendations from experiences relevant to an existing booking.",
+    "Use customer history and context to rank suitable choices.",
+    "Respect eligibility and availability, and consider fallback options where history is sparse.",
+    "Evaluate recommendations against historical customer choices and baseline approaches."
+  ],
+  "example": "A fictional guest with a history of cultural excursions is planning another holiday. The system could first rank relevant voyages and later recommend eligible cultural experiences for the chosen itinerary. This example illustrates the concept, not actual system output.",
+  "deep": [
+    {
+      "title": "Two recommendation contexts",
+      "description": "Voyage discovery considers the next potential trip. Experience recommendations consider the booked trip and its destination context. These distinct decisions benefit from separate ranking workflows."
+    },
+    {
+      "title": "Candidate relevance",
+      "description": "A general recommendation workflow identifies suitable candidates before ranking them. Customer history helps personalise the choices, while operational constraints prevent irrelevant suggestions."
+    },
+    {
+      "title": "Validation",
+      "description": "Compare ranked outputs with later observed choices using top-k relevance measures and appropriate baselines. A historical hit is not necessarily an incremental purchase."
+    },
+    {
+      "title": "Cold start and next steps",
+      "description": "Where little customer history exists, generalised recommendations can provide a fallback. Extending the workflow to first-time prospects is a planned direction rather than a completed deployment."
+    }
+  ],
+  "value": "Historical evaluation demonstrated improved shore-experience recommendation quality compared with baseline approaches. The workflows support discovery, engagement and potential cross-selling; live conversion or revenue uplift is not claimed.",
+  "learning": "A recommendation needs to be relevant, timely and eligible. Predictive quality alone does not guarantee commercial success."
+}

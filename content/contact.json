@@ -1,0 +1,16 @@
+{
+  "title": "Let’s build something meaningful",
+  "description": "I enjoy exploring ideas where business, data and technology come together. Whether it’s a meaningful challenge, an opportunity to collaborate, or simply an exchange of perspectives, I’d love to hear from you.",
+  "email": "aakash.j16@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/aakashj16",
+  "github": "https://www.github.com/aakashj16",
+  "cv": "/documents/Aakash_Sharma_CV.pdf",
+  "email_label": "Send an email",
+  "email_description": "Start a conversation",
+  "cv_label": "Download CV",
+  "cv_description": "Curriculum vitae · PDF",
+  "linkedin_label": "LinkedIn",
+  "linkedin_description": "Connect professionally",
+  "github_label": "GitHub",
+  "github_description": "Explore my public profile"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "What I bring",
+  "items": [
+    {
+      "title": "Business & Strategy",
+      "description": "Customer intelligence, commercial analytics, CRM and experimentation."
+    },
+    {
+      "title": "Data Science",
+      "description": "Predictive modelling, segmentation and recommendation systems."
+    },
+    {
+      "title": "Data & AI Engineering",
+      "description": "Python, SQL, cloud data platforms and applied AI exploration."
+    }
+  ]
+}
